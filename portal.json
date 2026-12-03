@@ -17,7 +17,7 @@
   "_MAILCHIMP": "mc_praefix muss sich vollstaendig von den Schwesterportalen unterscheiden. Gruppenfeld und Tag traegt Peter nach, wenn die Gruppe in Mailchimp angelegt ist.",
   "MC_PRAEFIX": "MVF Landmark-Newsletter",
   "MC_GRUPPE_NAME": "Studien Newsletter Landmark",
-  "MC_GRUPPE_FELD": "group[00000][0]",
+  "MC_GRUPPE_FELD": "",
   "MC_TAG_ID": "0",
   "_NEWSLETTER": "Texte der Newsletter-Seite.",
   "MC_TAG_STUDIEN": "",

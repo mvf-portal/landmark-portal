@@ -1,1 +1,80 @@
-[]
+[
+ {
+  "pmid": "43084787",
+  "journal": "N Engl J Med",
+  "year": "2026",
+  "author": "Bidel Z et al.",
+  "pubdate": "26.11.2026",
+  "added": "25.11.2026",
+  "transfer": "Metaanalyse europäischer und nordamerikanischer Studien, vergleichbare Versorgungssysteme",
+  "title": "Blutdrucksenkung über alle Risikostufen senkt kardiovaskuläre Ereignisse",
+  "sum": "Metaanalyse von 51 randomisierten Studien mit 357.440 Teilnehmern zur Frage, ob Blutdrucksenkung über alle Risikostufen kardiovaskuläre Ereignisse verhindert.",
+  "result": "Blutdrucksenkung um 5 mm Hg Hazard Ratio 0,90 (95%-KI 0,88–0,92) für kardiovaskuläre Ereignisse. Absolute Risikoreduktion war in der höchsten Risikogruppe 2,6 Prozentpunkte, in der niedrigsten 0,4 Prozentpunkte. Number needed to treat über 5 Jahre: 38 (höchste Risikogruppe) vs. 255 (niedrigste Risikogruppe). Sicherheitsendpunkte (kardiovaskuläre/hämodynamische Ereignisse, Nierenprobleme, Fall-assoziierte Ereignisse) zeigten keine relevanten Unterschiede zwischen Gruppen.",
+  "aufgenommen": "2026-12-07"
+ },
+ {
+  "pmid": "43038430",
+  "journal": "Circulation",
+  "year": "2026",
+  "author": "Li Z et al.",
+  "pubdate": "17.11.2026",
+  "added": "16.11.2026",
+  "transfer": "China, 15 Zentren, vergleichbare herzchirurgische Strukturen",
+  "title": "Biatriale Maze-Ablation senkt Rezidiv-Tachyarrhythmien nach Mitralklappen-OP",
+  "sum": "Randomisierte, einfachblinde Studie mit 323 Patienten mit persistierendem oder langfristig persistierendem Vorhofflimmern, die sich rheumatischer Mitralklappenoperation unterzogen, zur Frage, ob biatriale Maze-Ablation der linken Vorhof-Ablation bei Reduktion von Tachyarrhythmie-Rezidiven überlegen ist.",
+  "result": "Freiheit von Vorhof-Tachyarrhythmien >30 Sekunden ohne Antiarrhythmika nach 12 Monaten: biatrial 78,7% (129/164) vs. links-atrial 68,6% (109/159). Adjustierte Differenz 10,7 Prozentpunkte (einseitige 95%-KI unten 3%; p=0,01). Freiheit von permanentem Schrittmacher: biatrial 97,0% (159/164) vs. links-atrial 98,1% (156/159), Nichtunterlegenheit erfüllt (Differenz -1,1%; einseitige 95%-KI unten -3,9%; p=0,01).",
+  "aufgenommen": "2026-12-07"
+ },
+ {
+  "pmid": "43020097",
+  "journal": "Lancet",
+  "year": "2026",
+  "author": "Domínguez-Rodríguez S et al.",
+  "pubdate": "14.11.2026",
+  "added": "12.11.2026",
+  "transfer": "Multizentrische Studie in Afrika (Côte d'Ivoire, Malawi, Mosambik, Uganda, Sambia, Simbabwe)",
+  "title": "Empirische Tuberkulosetherapie bei HIV-Säuglingen mit schwerer Pneumonie senkt nicht die Mortalität",
+  "sum": "Randomisierte 2×2-faktorielle Studie mit 558 HIV-infizierten Säuglingen (28–365 Tage) in Afrika, die mit schwerer Pneumonie hospitalisiert waren, zur Frage, ob empirische Tuberkulosetherapie (6 Monate) die Mortalität senkt.",
+  "result": "Nach 12 Monaten starben 132 von 276 Patienten (48%) in der empirischen TB-Therapie-Gruppe und 121 von 282 (43%) in der Standard-care-Gruppe. Adjustierte Hazard Ratio 1,12 (95%-KI 0,87–1,43; p=0,39). Bei 15 Tagen: Odds Ratio 1,24 (95%-KI 0,83–1,84; p=0,30). Es gab keinen Unterschied in schwerwiegenden Nebenwirkungen (p=0,35).",
+  "aufgenommen": "2026-12-07"
+ },
+ {
+  "pmid": "43014822",
+  "journal": "BMJ",
+  "year": "2026",
+  "author": "Yang Y et al.",
+  "pubdate": "11.11.2026",
+  "added": "11.11.2026",
+  "transfer": "China, 5 tertiäre Kliniken, aber vergleichbare perioperative Standards",
+  "title": "ACE-Hemmer und ARBs morgens vor Operation senken perioperative Hypotonie",
+  "sum": "Randomisierte, doppelblinde Studie mit 2.012 älteren Patienten (60–80 Jahre), die ACE-Hemmer oder ARBs nehmen und zur Nicht-Kardio-Operation geplant sind, zur Frage, ob Absetzen dieser Medikation morgens vor der OP perioperative Hypotonie reduziert.",
+  "result": "Perioperative Hypotonie trat in 31,2% (n=314) der Gruppe ohne Antihypertensiva und in 45,5% (n=457) der Gruppe mit Antihypertensiva auf. Adjustierte Odds Ratio 0,52 (95%-KI 0,43–0,63); absolute Risikodifferenz -14,4% (95%-KI -18,5–-10,1%; p<0,001). Hypotonie-Dauer und Vasopressor-Bedarf waren ebenfalls in der Abstell-Gruppe niedriger (p<0,001). 30-Tage-Komplikationen und Mortalität unterschieden sich nicht (p>0,05).",
+  "aufgenommen": "2026-12-07"
+ },
+ {
+  "pmid": "43013818",
+  "journal": "N Engl J Med",
+  "year": "2026",
+  "author": "Pellegrini VD Jr et al.",
+  "pubdate": "12.11.2026",
+  "added": "11.11.2026",
+  "transfer": "USA und internationale Zentren, vergleichbare orthopädische Versorgungsstandards",
+  "title": "Aspirin nach Hüft- und Kniegelenkersatz nicht gleichwertig zu Rivaroxaban und Warfarin",
+  "sum": "Pragmatische vergleichende Effektivitätsstudie mit 15.317 Patienten nach Hüft- oder Kniegelenkersatz zur Frage, ob Aspirin 81 mg zweimal täglich nicht unterlegen ist gegenüber Warfarin oder Rivaroxaban 10 mg täglich über 30 Tage.",
+  "result": "Primärer Effektivitätsendpunkt (Tod oder symptomatische VTE) bei Aspirin 1,26%, Rivaroxaban 0,94%, Warfarin 1,23%. Aspirin vs. Rivaroxaban: Differenz 0,30 Prozentpunkte (95%-KI -0,20–0,81), Nichtunterlegenheitskriterium nicht erfüllt. Primärer Sicherheitsendpunkt (Blutung, Reoperation, MI) bei Aspirin 2,91%, Rivaroxaban 3,48%, Warfarin 3,36%. Keine signifikanten Unterschiede in 30-Tage-Komplikationen.",
+  "aufgenommen": "2026-12-07"
+ },
+ {
+  "pmid": "43003105",
+  "journal": "Lancet",
+  "year": "2026",
+  "author": "Lawitz E et al.",
+  "pubdate": "28.11.2026",
+  "added": "09.11.2026",
+  "transfer": "Internationale Phase-2b, aber Wirkstoff in Entwicklung, FDA-Zulassung noch ausstehend",
+  "title": "Efinopegdutide löst MASH-Steatohepatitis ohne Fibrose-Verschlimmerung auf",
+  "sum": "Phase-2b-Studie mit 381 Patienten mit biopsie-beweisbarer MASH (metabolic dysfunction-associated steatohepatitis) und F2–F3-Fibrose zur Frage, ob Efinopegdutide (GLP-1/Glucagon-Rezeptor-Co-Agonist) 1 Jahr lang einmal wöchentlich MASH ohne Fibrose-Verschlimmerung auflöst.",
+  "result": "MASH-Auflösung ohne Fibrose-Verschlimmerung nach 52 Wochen: Efinopegdutide 4 mg 56% (n=31/55), 7 mg 63% (n=31/49), 10 mg 61% (n=35/57) vs. Placebo 13% (n=7/53). Differenzen zum Placebo: 4 mg +43,0 Prozentpunkte (95%-KI 25,7–57,8; p<0,0001), 7 mg +49,5 (31,4–64,2; p<0,0001), 10 mg +47,8 (30,7–62,0; p<0,0001). Fibrose-Verbesserung um ≥1 Stufe ohne Steatohepatitis-Verschlimmerung: 7-mg-Gruppe 52% vs. Placebo 21% (p<0,0001). Häufigste Nebenwirkungen: gastrointestinal; 11% Abbrüche unter 10 mg vs. 1% unter Placebo.",
+  "aufgenommen": "2026-12-07"
+ }
+]

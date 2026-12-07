@@ -1,0 +1,33 @@
+{
+ "hub": "Knowledge-Hub Landmark-Studien",
+ "domain": "landmark.m-vf.de",
+ "datum": "2026-12-07",
+ "stand": "terminiert",
+ "titel": "MVF Landmark-Newsletter 07.12.2026",
+ "betreff": "Neueste Studien - Landmark-Studien – 7. Dezember 2026",
+ "anzahl": 6,
+ "pmids": [
+  "43084787",
+  "43038430",
+  "43020097",
+  "43014822",
+  "43013818",
+  "43003105"
+ ],
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100412",
+ "termin_utc": "2026-12-07T09:00:00+00:00",
+ "empfaenger": 1,
+ "listengroesse": 5843,
+ "beanstandungen": [],
+ "aussortiert": [],
+ "pool": {
+  "geholt": 60,
+  "bekannt": 0,
+  "pool": 47,
+  "gewaehlt": 6,
+  "neu": 6
+ },
+ "rubriken": {
+  "news": "4ce93dbcc9dade9b"
+ }
+}
